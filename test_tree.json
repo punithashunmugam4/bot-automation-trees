@@ -5,7 +5,7 @@
       "true": 1001,
       "false": 1002
     },
-    "metadata": "console.log(\"Starting Node 1000\");\nopenNewTab(\"https://yts.bz/\");\n      if (true) { \n       globalVars.set(\"next\", \"true\");\n      } else { \n        globalVars.set(\"next\", \"false\");\n      }\n\n console.log(\"End of Node 1000\");"
+    "metadata": "console.log(\"Starting Node 1000\");\nactions.openNewTab(\"https://yts.bz/\");\n      if (true) { \n       globalVars.set(\"next\", \"true\");\n      } else { \n        globalVars.set(\"next\", \"false\");\n      }\n\n console.log(\"End of Node 1000\");"
   },
   "1001": {
     "name": "Success Logger",
