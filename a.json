@@ -1,0 +1,14 @@
+{
+  "1000": {
+    "name": "Start",
+    "conditionalRoutes": {
+      "next": 1001
+    },
+    "metadata": "console.log(\"Starting Node 1000\");\nopenNewTab(\"https://yts.bz/\");\nglobalVars.set(\"next\", \"next\");\n\n console.log(\"End of Node 1000\");"
+  },
+  "1001": {
+    "name": "Success Logger",
+    "conditionalRoutes": {},
+    "metadata": "console.log(\"Running Node 1001\");\n//Code here \n\n\nconsole.log(\"End of Node 1001\");"
+  }
+}
