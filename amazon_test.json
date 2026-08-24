@@ -4,14 +4,14 @@
     "conditionalRoutes": {
       "true": 1001
     },
-    "metadata": "console.log(\"Starting Node 1000\");\n\nactions.openNewTab('https://www.amazon.in/');\n console.log(\"End of Node 1000\");"
+    "metadata": "console.log(\"Starting Node 1000\");\n\n actions.openNewTab('https://www.amazon.in/');\n console.log(\"End of Node 1000\");"
   },
   "1001": {
     "name": "Success Logger",
     "conditionalRoutes": {
       "Next": 1003
     },
-    "metadata": "console.log(\"Running Node 1001\");\n//Code here \n actions.write_to_xpath(\"/html/body/div[1]/header/div/div[1]/div[2]/div/form/div[2]/div[1]/input\", 'Mobile',document.getElementById(\"twotabsearchtextbox\"));\nsleep(2000);\nclickwait_onload(\"/html/body/div[1]/header/div/div[1]/div[2]/div/form/div[3]/div/span/input\",document.getElementById(\"nav-search-submit-button\"));\n\n\nconsole.log(\"End of Node 1001\");"
+    "metadata": "console.log(\"Running Node 1001\");\n//Code here \n actions.write_to_xpath(\"/html/body/div[1]/header/div/div[1]/div[2]/div/form/div[2]/div[1]/input\", 'Mobile',document.getElementById(\"twotabsearchtextbox\"));\n actions.sleep(2000);\nclickwait_onload(\"/html/body/div[1]/header/div/div[1]/div[2]/div/form/div[3]/div/span/input\",document.getElementById(\"nav-search-submit-button\"));\n\n\nconsole.log(\"End of Node 1001\");"
   },
   "1003": {
     "name": "Product search",
