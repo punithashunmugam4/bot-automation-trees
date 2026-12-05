@@ -1,4 +1,4 @@
 {
   "version": "1.0.1",
-  "bot_list": ["moviesmod_script_test.json", "amazon_test.json"]
+  "bot_list": ["moviesmod_script_test.json", "amazon_test.json", "rpa_script_test.json"]
 }
