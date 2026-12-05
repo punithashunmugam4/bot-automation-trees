@@ -1,0 +1,28 @@
+{
+  "1000": {
+    "name": "Start",
+    "conditionalRoutes": {
+      "next": 1001
+    },
+    "metadata": "console.log(\"Starting Node 1000\");\nactions.openNewTab(\"https://yts.bz/\");\nglobalVars.set(\"next\", \"next\");\nconsole.log(\"End of Node 1000\");"
+  },
+  "1001": {
+    "name": "Open Amazon",
+    "conditionalRoutes": {
+      "Next": 1002
+    },
+    "metadata": "console.log(\"Running Node 1001\");\n// Code here\nactions.openNewTab('https://www.amazon.in/');\nconsole.log(\"End of Node 1001\");"
+  },
+  "1002": {
+    "name": "Search",
+    "conditionalRoutes": {
+      "Next": 1003
+    },
+    "metadata": "console.log(\"Running Node 1002\");\n// Code here\nlet search_input=document.getElementById(\"twotabsearchtextbox\");\nif (search_input) search_input.value=\"Mobile\";\nglobalVars.set(\"next\", \"next\");\nconsole.log(\"End of Node 1002\");"
+  },
+  "1003": {
+    "name": "End",
+    "conditionalRoutes": {},
+    "metadata": "console.log(\"Running Node 1003\");\nconsole.log(\"end\")\nconsole.log(\"End of Node 1003\");"
+  }
+}
